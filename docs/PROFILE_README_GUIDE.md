@@ -44,15 +44,15 @@ Optional: a single GitHub stats card *or* WakaTime block — pick one, not both.
 - Broken automation (see §4).
 - "Keep-alive" dummy commits — they add noise to your history.
 
-## 4. Issues in this repo right now
+## 4. Cleanup done
 
-| Issue | Fix |
-|-------|-----|
-| `README.md` has no real content | Replace with the template below. |
-| `waka-readme.yml` runs daily but README has no `<!--START_SECTION:waka-->` / `<!--END_SECTION:waka-->` markers, so it does nothing | Add markers or delete the workflow. |
-| `fetch-blog-articles.yml` is fully commented out | Re-enable it with `<!-- BLOG-POST-LIST:START -->` / `<!-- BLOG-POST-LIST:END -->` markers; bump `actions/checkout@v2` → `v4`. |
-| `athul/waka-readme@master`, `gautamkrishnar/blog-post-workflow@master` pinned to a moving branch | Pin to a release tag (supply-chain safety). |
-| `devcard.svg` (288 KB) + `chrisachinga.png` (294 KB) in repo, devcard not referenced in README | Use them or remove; daily.dev devcard is low value for hiring. |
+- Removed `waka-readme.yml` (had no README markers, did nothing).
+- Removed `fetch-blog-articles.yml` (was fully commented out).
+- Removed `DevCard.yml` and `devcard.svg` / `chrisachinga.png` (unused in README).
+  This also drops the `@master`-pinned actions.
+
+To show blog posts later, add a fresh workflow pinned to a release tag
+(e.g. `gautamkrishnar/blog-post-workflow@v1`, `actions/checkout@v4`).
 
 ## 5. Template (fill in the `<...>` parts)
 
